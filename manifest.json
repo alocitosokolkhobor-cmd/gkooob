@@ -1,0 +1,21 @@
+{
+  "name": "Taskify Pro - Smart Coach",
+  "short_name": "Taskify",
+  "description": "AI-powered productivity studio for professionals.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#38bdf8",
+  "icons": [
+    {
+      "src": "https://api.dicebear.com/7.x/shapes/svg?seed=taskify&backgroundColor=38bdf8",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://api.dicebear.com/7.x/shapes/svg?seed=taskify&backgroundColor=38bdf8",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

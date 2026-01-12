@@ -1,0 +1,19 @@
+{
+  "name": "Taskify Pro",
+  "short_name": "Taskify",
+  "description": "An intelligent productivity coach with Advanced Notes, Alarms, and AI features.",
+  "icons": [
+    {
+      "src": "https://api.dicebear.com/7.x/shapes/svg?seed=taskify&backgroundColor=38bdf8",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#020617",
+  "background_color": "#020617",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
